@@ -21,4 +21,27 @@ public class MainClass {
     public static void demo(int b){ // biến tham số
 //        System.out.println(a); // bên ngoài ham main
     }
+
+    public static boolean strongPass(String pass){
+        // tối thiểu 8 kí tu
+        // ko chứ khoảng trắng
+        // chứ chữ hoa, chữ thuong và ki tu dac biet
+        boolean isCheck1 = pass.length() >=8;
+        if (isCheck1){
+            boolean isCheck2 = true;
+            for (int i = 0; i < pass.length(); i++) {
+                if (pass.charAt(i) == ' '){
+                    isCheck2 = false;
+                    break;
+                }
+            }
+            if (isCheck2){
+                return true;
+            }else {
+                return false;
+            }
+        }else {
+            return false;
+        }
+    }
 }

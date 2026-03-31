@@ -3,7 +3,10 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/java-core.iml" filepath="$PROJECT_DIR$/.idea/java-core.iml" />
+      <module fileurl="file://$PROJECT_DIR$/projecy/project.iml" filepath="$PROJECT_DIR$/projecy/project.iml" />
       <module fileurl="file://$PROJECT_DIR$/session01/session01.iml" filepath="$PROJECT_DIR$/session01/session01.iml" />
+      <module fileurl="file://$PROJECT_DIR$/session02/session02.iml" filepath="$PROJECT_DIR$/session02/session02.iml" />
+      <module fileurl="file://$PROJECT_DIR$/session03/session03.iml" filepath="$PROJECT_DIR$/session03/session03.iml" />
     </modules>
   </component>
 </project>

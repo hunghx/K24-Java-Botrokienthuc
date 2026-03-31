@@ -9,6 +9,7 @@ public class Condition {
         } else {
             // thuc thi neu dieu kien sai
             System.out.println("a ko lon hon 10");
+
         }
 
         // Switch - case

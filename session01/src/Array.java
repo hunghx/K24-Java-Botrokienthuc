@@ -20,8 +20,6 @@ public class Array {
             // lam viec đc vơi value
             System.out.println(value);
         }
-
-
         boolean b =  isOdd(10);
     }
 
@@ -40,4 +38,6 @@ public class Array {
 //        }
         return n % 2 != 0;
     }
+
+
 }
